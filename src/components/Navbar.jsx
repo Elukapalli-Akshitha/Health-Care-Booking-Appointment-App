@@ -66,7 +66,7 @@ const Navbar = () => {
           </div>
         ) : (
           <button
-            className="bg-primary text-white px-8 py-3 rounded-full  m-auto hidden md:block"
+            className="bg-primary text-white px-8 py-3 rounded-full  m-auto hidden md:block cursor-pointer"
             onClick={() => {
               navigate("/login");
             }}

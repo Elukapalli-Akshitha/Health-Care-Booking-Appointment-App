@@ -96,7 +96,7 @@ const Login = () => {
         </div>
         <button
           type="submit"
-          className="w-full  bg-primary  text-white py-2 rounded-md text-base"
+          className="w-full  bg-primary  text-white py-2 rounded-md text-base cursor-pointer"
         >
           {state === "Sign Up" ? "Create Account" : "Login"}
         </button>
