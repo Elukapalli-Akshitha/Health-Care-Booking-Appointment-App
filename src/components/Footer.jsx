@@ -31,8 +31,8 @@ const Footer = () => {
         <div>
           <p className="uppercase text-xl font-medium mb-5">Get In Touch</p>
           <ul className="flex flex-col gap-2 text-gray-600">
-            <li>+1-212-456-7890</li>
-            <li>textxyz@gmail.com</li>
+            <li>+91 - 123-456-789-0</li>
+            <li>akshitha@gmail.com</li>
           </ul>
         </div>
       </div>

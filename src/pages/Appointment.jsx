@@ -98,13 +98,32 @@ const Appointment = () => {
         { headers: { token } }
       );
       console.log(data);
+     
       if (data.success) {
-        toast.success(data.message);
-        getDoctorsData();
-        navigate("/my-appointment");
-      } else {
-        toast.error(data.message);
-      }
+  toast.success(
+    <div className="text-sm">
+      <p className="font-semibold text-green-600">Appointment Booked!</p>
+      <p className="text-gray-700 mt-1">{data.message}</p>
+      <button
+        onClick={() => navigate("/my-appointment")}
+        className="mt-3 bg-green-500 hover:bg-green-600 text-white px-4 py-1.5 rounded text-xs"
+      >
+        Go to My Appointments
+      </button>
+    </div>,
+    {
+      position: "top-right",
+      autoClose: 6000,
+      closeOnClick: false,
+      pauseOnHover: true,
+    }
+  );
+  getDoctorsData();
+} else {
+  toast.error(data.message);
+}
+
+
     } catch (error) {
       console.log(error);
       toast.error(error.message);
